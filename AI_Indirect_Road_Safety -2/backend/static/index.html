@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Road Safety Intelligence</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🚀 AI Road Safety Intelligence</h1>
+
+    <div class="buttons">
+        <button onclick="toggleLive()">Pause Live Feed</button>
+        <button onclick="randomize()">Randomize Sensors</button>
+        <button onclick="automaticPrediction()">Automatic Prediction</button>
+
+    </div>
+
+    <div class="alert">
+        <h2>⚠ CAUTION ADVISED</h2>
+        <p>Safe Speed: <span id="speed">--</span> km/h</p>
+        <p>Severity Risk: <span id="severity">--</span></p>
+    </div>
+    <div class="sensor-grid">
+
+  <div class="sensor-card weather">
+    <div class="circle">🌤</div>
+    <p class="value" id="weather">6.7</p>
+    <span>WEATHER</span>
+  </div>
+
+  <div class="sensor-card traffic">
+    <div class="circle">🚗</div>
+    <p class="value" id="traffic">1.5</p>
+    <span>TRAFFIC</span>
+  </div>
+
+  <div class="sensor-card visibility">
+    <div class="circle">👁</div>
+    <p class="value" id="visibility">6.7</p>
+    <span>VISIBILITY</span>
+  </div>
+
+  <div class="sensor-card road">
+    <div class="circle">🛣</div>
+    <p class="value" id="road">6.3</p>
+    <span>ROAD</span>
+  </div>
+
+  <div class="sensor-card heavy">
+    <div class="circle">🚚</div>
+    <p class="value" id="heavy">19.6%</p>
+    <span>HEAVY %</span>
+  </div>
+
+</div>
+<!-- REAL-TIME PREDICTION ANALYTICS -->
+<div class="analytics-card">
+  <h3>📈 REAL-TIME PREDICTION ANALYTICS</h3>
+  <canvas id="predictionChart"></canvas>
+
+  <div class="legend">
+    <span class="safe">● Safe Speed (km/h)</span>
+    <span class="risk">● Risk Score</span>
+  </div>
+</div>
+
+<!-- AI RECOMMENDATIONS -->
+<div class="ai-recommend">
+  <span class="bot">🤖 AI RECOMMENDATIONS</span>
+  <span class="live">LIVE</span>
+</div>
+
+<div class="recommend-box" id="recommendation">
+  Monitoring road conditions...
+</div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

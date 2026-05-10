@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MediTriage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>MediTriage</h2>
+  <button onclick="openModal()">+ New Patient</button>
+</header>
+
+<div class="cards">
+  <div>Total Patients <span id="total">0</span></div>
+  <div>Critical Priority <span id="critical">0</span></div>
+  <div>Avg. Wait (min) <span id="avg">0</span></div>
+</div>
+
+<h3>Patient Queue</h3>
+<div id="queue"></div>
+
+<!-- MODAL -->
+<div id="modal">
+  <div class="modal-content">
+    <h3>New Patient Intake</h3>
+    <input id="name" placeholder="Full Name">
+    <input id="age" placeholder="Age">
+    <select id="gender">
+      <option>Male</option>
+      <option>Female</option>
+    </select>
+    <textarea id="symptoms" placeholder="Symptoms"></textarea>
+    <input id="hr" placeholder="Heart Rate">
+    <input id="temp" placeholder="Temperature">
+    <input id="oxy" placeholder="Oxygen">
+    <button onclick="register()">Submit</button>
+    <button onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
